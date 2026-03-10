@@ -1,0 +1,15 @@
+.App {
+  min-height: 100vh;
+  background: #f5f7fb;
+  padding: 2rem 0;
+}
+
+.products-container {
+  padding: 1.5rem 0;
+}
+
+.centered-state {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
